@@ -1,4 +1,3 @@
-loadstring(game:HttpGet("https://lua.expert/script.lua"))()
 --[[
 	Dex++
 	Version 3.0
